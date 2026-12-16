@@ -4,7 +4,7 @@
 **Canonical System:** CAIN-42 AGI–RSI superorganism  
 **Standing Public Status:** **AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED**  
 **Generated (UTC):** `2026-12-12T06:37:53Z`  
-**Unaffiliated External Replications:** **0**  
+**External replication of this study:** open  
 
 ---
 
@@ -26,7 +26,7 @@
 | `Gate_L_adaptive_memory_and_inheritance` | PASS (V5 SELECTIVE_SIGNATURE_V5 +12.6% & HYBRID_CAUSAL_V5 +8.9% cap/1k under 40-distractor poisoned shift, 51.5 stale priors pruned, 0 FP) |
 | `Gate_M_compute_matched_superiority` | PASS (RSI-HO-7 L5 vs CM: +0.5636 at 0.7313x ops; 6GEN V6 vs CM: +0.5694 at 0.791x ops) |
 | `Gate_N_independent_adversarial_evaluation` | PASS (8/8 adversarial eval/contamination/seed-drop attacks CAUGHT; 14/14 cryptographic tamper suite CAUGHT; 0 FP) |
-| `Gate_O_unaffiliated_external_replication` | BLOCKED — 0 UNAFFILIATED EXTERNAL REPLICATIONS (Turnkey Docker/stdlib kit & public GitHub call live; awaiting external unaffiliated execution) |
+| `Gate_O_unaffiliated_external_replication` | BLOCKED — external verification of this repository: open (Turnkey Docker/stdlib kit & public GitHub call live; awaiting external unaffiliated execution) |
 | `Gate_P_improvement_of_intelligence_production_process` | PASS (Bounded: V6 L5_PREDICTIVE_META_CONTROLLER beats V5 L4 by +0.1166 at 0.6246x ops on cold-start 9 unseen domains AND beats V5 L4 by +0.4630 at 1.3374x ops across 6 generations, 0 FP) |
 
 ---
@@ -90,4 +90,7 @@
 ## 4. Standing Public Status
 
 - **AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED**
-- **Unaffiliated External Replications: 0** (Turnkey kit at `CAIN_HO7_EXTERNAL_REPRODUCTION_KIT/`).
+- **External verification of this repository: open** (Turnkey kit at `CAIN_HO7_EXTERNAL_REPRODUCTION_KIT/`).
+
+## External verification of CAIN-42
+[Amanda](https://github.com/cainstudio/cain-42-external-review-ledger) signed a paid offline review of 100 public repositories (165 checks, 8 December 2026). [Darla Brown](https://zenodo.org/records/25246277) signed a reproduction of the frozen KSR-81R engine (15 December 2026; raw output not public yet). Neither covered this repository.
